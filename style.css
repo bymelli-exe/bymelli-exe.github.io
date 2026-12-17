@@ -1,0 +1,175 @@
+
+@import url('https://fonts.googleapis.com/css2?family=VT323&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+    --green: #102f22;
+    --dark: #071c14;
+    --gold: #d4af37;
+    --ivory: #f5f0e9;
+    --blue: #258fce;
+    --light-green: #83cf79;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px 14px;
+    background-color: var(--dark);
+    background-image:
+        linear-gradient(#ffffff04 1px, transparent 1px),
+        linear-gradient(90deg, #ffffff04 1px, transparent 1px);
+    background-size: 24px 24px;
+    color: var(--ivory);
+    font-family: 'Space Mono', monospace;
+}
+
+.terminal {
+    max-width: 520px;
+    margin: 0 auto;
+    border: 2px solid var(--gold);
+    background: var(--green);
+    box-shadow: 0 0 30px #d4af3715;
+}
+
+.window-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-bottom: 2px solid var(--gold);
+    background: var(--dark);
+    color: var(--gold);
+    font-family: 'VT323', monospace;
+    font-size: 24px;
+}
+
+.intro {
+    text-align: center;
+    padding: 24px 12px 12px;
+}
+
+h1 {
+    font-family: 'VT323', monospace;
+    font-size: clamp(44px, 12vw, 72px);
+    font-weight: normal;
+    color: var(--gold);
+    margin: 0;
+    text-shadow: 3px 3px #000;
+}
+
+.intro p {
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.status {
+    color: var(--light-green);
+    letter-spacing: 2px;
+    animation: pulse 2s infinite;
+}
+
+.links {
+    padding: 12px 20px;
+}
+
+h2 {
+    font-family: 'VT323', monospace;
+    font-size: 24px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: var(--gold);
+    margin-top: 24px;
+}
+
+.links a,
+.links button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 15px;
+    border: 1px solid var(--gold);
+    background: var(--dark);
+    color: var(--ivory);
+    text-decoration: none;
+    text-align: left;
+    font: inherit;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.links a:hover,
+.links a:focus-visible {
+    background: var(--gold);
+    color: var(--dark);
+    transform: translateX(3px);
+}
+
+.links button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.ruby {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 24px 20px;
+}
+
+#ruby-button {
+    flex-shrink: 0;
+    width: 90px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+}
+
+#ruby-button img {
+    width: 100%;
+    image-rendering: pixelated;
+    animation: float 3s ease-in-out infinite;
+}
+
+.speech-bubble {
+    flex: 1;
+    border: 1px solid var(--blue);
+    padding: 12px;
+    background: var(--dark);
+    font-size: 12px;
+}
+
+.speech-bubble strong {
+    color: var(--gold);
+    font-family: 'VT323', monospace;
+    font-size: 22px;
+}
+
+footer {
+    padding: 16px 10px;
+    border-top: 1px solid var(--gold);
+    text-align: center;
+    font-size: 10px;
+    color: var(--gold);
+    background: var(--dark);
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
