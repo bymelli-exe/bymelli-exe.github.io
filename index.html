@@ -11,56 +11,37 @@
 </head>
 
 <body>
+
+    <div id="boot-screen" aria-hidden="true">
+        <div class="boot-content">
+            <h1>bymelli.exe</h1>
+            <p>INITIALIZING WORKSHOP...</p>
+            <p>LOADING RUBY.EXE...</p>
+            <div class="boot-progress">
+                <div class="boot-fill"></div>
+            </div>
+            <p class="boot-status">SYSTEM ONLINE</p>
+        </div>
+    </div>
+
+    <div class="circuit-background" aria-hidden="true"></div>
+
     <main class="terminal">
 
         <header class="window-bar">
             <span>&gt; bymelli.exe</span>
-            <span>─ □ ×</span>
+            <span aria-hidden="true">─ □ ×</span>
         </header>
 
-        <section class="intro">
-            <h1>bymelli.exe</h1>
-            <p>creative tech, inventions &amp; finance</p>
-            <p class="status">● SYSTEM ONLINE</p>
+        <section class="banner">
+            <img src="banner.PNG"
+                 alt="bymelli.exe — creative tech, inventions and finance">
         </section>
 
-        <section class="links">
-            <h2>THE WORKSHOP</h2>
-
-            <a href="https://github.com/bymelli-exe">
-                💻 Source code
-            </a>
-
-            <button disabled>
-                ⚙️ Projects &amp; inventions — coming soon
-            </button>
-
-            <button disabled>
-                🔧 Parts &amp; materials — coming soon
-            </button>
-
-            <button disabled>
-                🛠️ My equipment — coming soon
-            </button>
-
-            <h2>CONNECT</h2>
-
-            <a href="https://www.instagram.com/bymelli.exe/">
-                Instagram
-            </a>
-
-            <a href="https://www.tiktok.com/@bymelli.exe">
-                TikTok
-            </a>
-
-            <a href="https://www.youtube.com/@bymelliexe">
-                YouTube
-            </a>
-
-            <a href="mailto:bymelli.exe@gmail.com">
-                Contact
-            </a>
-        </section>
+        <div class="system-bar">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE // RUBY.EXE RUNNING
+        </div>
 
         <section class="ruby">
             <button id="ruby-button" aria-label="Talk to Ruby">
@@ -69,16 +50,82 @@
 
             <div class="speech-bubble">
                 <strong>RUBY.EXE</strong>
-                <p id="ruby-message">
-                    She builds it. I take the credit.
+                <p id="ruby-message" aria-live="polite">
+                    Welcome to my workshop.
+                    Melli works here too.
                 </p>
+                <small class="ruby-hint">
+                    TAP RUBY TO INTERACT
+                </small>
+            </div>
+        </section>
+
+        <section class="links">
+            <h2>01 // THE WORKSHOP</h2>
+
+            <a class="workshop-link"
+               href="https://github.com/bymelli-exe">
+                <span class="pixel-icon">&lt;/&gt;</span>
+                <span>Source code</span>
+                <span class="arrow">›</span>
+            </a>
+
+            <button class="workshop-link" disabled>
+                <span class="pixel-icon">⚙</span>
+                <span>Projects &amp; inventions</span>
+                <small>SOON</small>
+            </button>
+
+            <button class="workshop-link" disabled>
+                <span class="pixel-icon">▦</span>
+                <span>Parts &amp; materials</span>
+                <small>SOON</small>
+            </button>
+
+            <button class="workshop-link" disabled>
+                <span class="pixel-icon">⚒</span>
+                <span>My equipment</span>
+                <small>SOON</small>
+            </button>
+
+            <h2>02 // CONNECT</h2>
+
+            <div class="social-grid">
+
+                <a class="social-link"
+                   href="https://www.instagram.com/bymelli.exe/">
+                    <span class="social-icon">◎</span>
+                    <span>Instagram</span>
+                </a>
+
+                <a class="social-link"
+                   href="https://www.tiktok.com/@bymelli.exe">
+                    <span class="social-icon">♪</span>
+                    <span>TikTok</span>
+                </a>
+
+                <a class="social-link"
+                   href="https://www.youtube.com/@bymelliexe">
+                    <span class="social-icon">▶</span>
+                    <span>YouTube</span>
+                </a>
+
+                <a class="social-link"
+                   href="mailto:bymelli.exe@gmail.com">
+                    <span class="social-icon">✉</span>
+                    <span>Contact</span>
+                </a>
+
             </div>
         </section>
 
         <footer>
-            Built by Melli. Approved by Ruby.
+            <div class="footer-progress"></div>
+            <p>Built by Melli. Approved by Ruby.</p>
+            <small>WORKSHOP VERSION 2.0</small>
         </footer>
 
     </main>
+
 </body>
 </html>
